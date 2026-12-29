@@ -95,7 +95,7 @@ The presentation video can be found [here](https://www.youtube.com/watch?v=kcXan
 ## Contributors
 
 1. @ao9000 (Adrian Ong) - Data Preparation & Cleaning, Exploratory Data Analysis, Model Training Attempt 3
-2. @gchjeremy (Jeremy Goh) - Model Training Attempt 1 & 2, Presentation Slides, Presenter
+2. @risktaker101 (Jeremy Goh) - Model Training Attempt 1 & 2, Presentation Slides, Presenter
 3. @Hasterwfsc (Nigel Chok) - Model Training Attempt 1 & 2, Presentation Slides, Presenter
 
 ## References
